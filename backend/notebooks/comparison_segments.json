@@ -1,0 +1,534 @@
+{
+    "Bandido - Vamos Amigos _Eurodance Version_.wav": {
+        "filename": "Bandido - Vamos Amigos _Eurodance Version_.wav",
+        "processing_sec": 0.53,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 7.2,
+                "time": "00:00.000 → 00:07.200",
+                "duration": 7.2,
+                "label": "verse"
+            },
+            {
+                "start": 7.2,
+                "end": 20.88,
+                "time": "00:07.200 → 00:20.881",
+                "duration": 13.68,
+                "label": "chorus"
+            },
+            {
+                "start": 20.88,
+                "end": 35.28,
+                "time": "00:20.881 → 00:35.281",
+                "duration": 14.4,
+                "label": "chorus"
+            }
+        ],
+        "structure": "verse-chorus-chorus",
+        "stats": {
+            "count": 3,
+            "duration": 35.28,
+            "labels": {
+                "chorus": 2,
+                "verse": 1
+            }
+        }
+    },
+    "Céline Dion - The Power Of Love _Official Remastered HD Video_.wav": {
+        "filename": "Céline Dion - The Power Of Love _Official Remastered HD Video_.wav",
+        "processing_sec": 0.5,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 28.32,
+                "time": "00:00.000 → 00:28.321",
+                "duration": 28.32,
+                "label": "verse"
+            },
+            {
+                "start": 28.32,
+                "end": 32.52,
+                "time": "00:28.321 → 00:32.521",
+                "duration": 4.2,
+                "label": "chorus"
+            }
+        ],
+        "structure": "verse-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 32.52,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "DJ Snake - Taki Taki ft_ Selena Gomez_ Ozuna_ Cardi B _Official Music Video_.wav": {
+        "filename": "DJ Snake - Taki Taki ft_ Selena Gomez_ Ozuna_ Cardi B _Official Music Video_.wav",
+        "processing_sec": 0.43,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 13.2,
+                "time": "00:00.000 → 00:13.201",
+                "duration": 13.2,
+                "label": "intro"
+            },
+            {
+                "start": 13.2,
+                "end": 29.76,
+                "time": "00:13.201 → 00:29.761",
+                "duration": 16.56,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse",
+        "stats": {
+            "count": 2,
+            "duration": 29.76,
+            "labels": {
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Ed Sheeran - Bad Habits _Official Lyric Video_.wav": {
+        "filename": "Ed Sheeran - Bad Habits _Official Lyric Video_.wav",
+        "processing_sec": 0.77,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 10.68,
+                "time": "00:00.000 → 00:10.680",
+                "duration": 10.68,
+                "label": "intro"
+            },
+            {
+                "start": 10.68,
+                "end": 25.92,
+                "time": "00:10.680 → 00:25.921",
+                "duration": 15.24,
+                "label": "verse"
+            },
+            {
+                "start": 25.92,
+                "end": 39.72,
+                "time": "00:25.921 → 00:39.722",
+                "duration": 13.8,
+                "label": "chorus"
+            },
+            {
+                "start": 39.72,
+                "end": 53.28,
+                "time": "00:39.722 → 00:53.282",
+                "duration": 13.56,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-verse-chorus-chorus",
+        "stats": {
+            "count": 4,
+            "duration": 53.28,
+            "labels": {
+                "chorus": 2,
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "I-DLE - Nxde.wav": {
+        "filename": "I-DLE - Nxde.wav",
+        "processing_sec": 0.2,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 2.04,
+                "time": "00:00.000 → 00:02.040",
+                "duration": 2.04,
+                "label": "verse"
+            },
+            {
+                "start": 2.04,
+                "end": 9.0,
+                "time": "00:02.040 → 00:09.000",
+                "duration": 6.96,
+                "label": "chorus"
+            }
+        ],
+        "structure": "verse-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 9.0,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "Juice WRLD - Lucid Dreams _Official Music Video_.wav": {
+        "filename": "Juice WRLD - Lucid Dreams _Official Music Video_.wav",
+        "processing_sec": 0.68,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 24.12,
+                "time": "00:00.000 → 00:24.121",
+                "duration": 24.12,
+                "label": "intro"
+            },
+            {
+                "start": 24.12,
+                "end": 46.92,
+                "time": "00:24.121 → 00:46.922",
+                "duration": 22.8,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse",
+        "stats": {
+            "count": 2,
+            "duration": 46.92,
+            "labels": {
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Katy Perry - Dark Horse _Lyrics_ ft_ Juicy J.wav": {
+        "filename": "Katy Perry - Dark Horse _Lyrics_ ft_ Juicy J.wav",
+        "processing_sec": 0.53,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 15.36,
+                "time": "00:00.000 → 00:15.361",
+                "duration": 15.36,
+                "label": "intro"
+            },
+            {
+                "start": 15.36,
+                "end": 29.76,
+                "time": "00:15.361 → 00:29.761",
+                "duration": 14.4,
+                "label": "verse"
+            },
+            {
+                "start": 29.76,
+                "end": 33.36,
+                "time": "00:29.761 → 00:33.361",
+                "duration": 3.6,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-verse-chorus",
+        "stats": {
+            "count": 3,
+            "duration": 33.36,
+            "labels": {
+                "chorus": 1,
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Mariah Carey - Without You _Official Lyric Video_.wav": {
+        "filename": "Mariah Carey - Without You _Official Lyric Video_.wav",
+        "processing_sec": 0.53,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 16.68,
+                "time": "00:00.000 → 00:16.681",
+                "duration": 16.68,
+                "label": "verse"
+            },
+            {
+                "start": 16.68,
+                "end": 33.72,
+                "time": "00:16.681 → 00:33.721",
+                "duration": 17.04,
+                "label": "chorus"
+            }
+        ],
+        "structure": "verse-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 33.72,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "Mark Ronson - Uptown Funk _Official Video_ ft_ Bruno Mars.wav": {
+        "filename": "Mark Ronson - Uptown Funk _Official Video_ ft_ Bruno Mars.wav",
+        "processing_sec": 0.74,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 34.56,
+                "time": "00:00.000 → 00:34.561",
+                "duration": 34.56,
+                "label": "chorus"
+            },
+            {
+                "start": 34.56,
+                "end": 51.36,
+                "time": "00:34.561 → 00:51.362",
+                "duration": 16.8,
+                "label": "verse"
+            }
+        ],
+        "structure": "chorus-verse",
+        "stats": {
+            "count": 2,
+            "duration": 51.36,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "Rihanna-Love without Tragedy_only_.wav": {
+        "filename": "Rihanna-Love without Tragedy_only_.wav",
+        "processing_sec": 0.56,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 15.36,
+                "time": "00:00.000 → 00:15.361",
+                "duration": 15.36,
+                "label": "intro"
+            },
+            {
+                "start": 15.36,
+                "end": 30.48,
+                "time": "00:15.361 → 00:30.481",
+                "duration": 15.12,
+                "label": "verse"
+            },
+            {
+                "start": 30.48,
+                "end": 37.2,
+                "time": "00:30.481 → 00:37.201",
+                "duration": 6.72,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-verse-chorus",
+        "stats": {
+            "count": 3,
+            "duration": 37.2,
+            "labels": {
+                "chorus": 1,
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Smoke On The Water _2024 Remastered_.wav": {
+        "filename": "Smoke On The Water _2024 Remastered_.wav",
+        "processing_sec": 0.33,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 5.88,
+                "time": "00:00.000 → 00:05.880",
+                "duration": 5.88,
+                "label": "chorus"
+            },
+            {
+                "start": 5.88,
+                "end": 20.76,
+                "time": "00:05.880 → 00:20.761",
+                "duration": 14.88,
+                "label": "inst"
+            }
+        ],
+        "structure": "chorus-inst",
+        "stats": {
+            "count": 2,
+            "duration": 20.76,
+            "labels": {
+                "chorus": 1,
+                "inst": 1
+            }
+        }
+    },
+    "Taylor Swift - Look What You Made Me Do.wav": {
+        "filename": "Taylor Swift - Look What You Made Me Do.wav",
+        "processing_sec": 0.68,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 15.84,
+                "time": "00:00.000 → 00:15.841",
+                "duration": 15.84,
+                "label": "chorus"
+            },
+            {
+                "start": 15.84,
+                "end": 30.84,
+                "time": "00:15.841 → 00:30.841",
+                "duration": 15.0,
+                "label": "chorus"
+            },
+            {
+                "start": 30.84,
+                "end": 45.24,
+                "time": "00:30.841 → 00:45.242",
+                "duration": 14.4,
+                "label": "verse"
+            }
+        ],
+        "structure": "chorus-chorus-verse",
+        "stats": {
+            "count": 3,
+            "duration": 45.24,
+            "labels": {
+                "chorus": 2,
+                "verse": 1
+            }
+        }
+    },
+    "Vanilla Ice - Ice Ice Baby _Official Music Video_.wav": {
+        "filename": "Vanilla Ice - Ice Ice Baby _Official Music Video_.wav",
+        "processing_sec": 0.62,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 24.72,
+                "time": "00:00.000 → 00:24.721",
+                "duration": 24.72,
+                "label": "intro"
+            },
+            {
+                "start": 24.72,
+                "end": 42.0,
+                "time": "00:24.721 → 00:42.002",
+                "duration": 17.28,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse",
+        "stats": {
+            "count": 2,
+            "duration": 42.0,
+            "labels": {
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "_DANCE_ 싸이 _PSY_ - 챔피언.wav": {
+        "filename": "_DANCE_ 싸이 _PSY_ - 챔피언.wav",
+        "processing_sec": 0.35,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 16.08,
+                "time": "00:00.000 → 00:16.081",
+                "duration": 16.08,
+                "label": "chorus"
+            },
+            {
+                "start": 16.08,
+                "end": 23.16,
+                "time": "00:16.081 → 00:23.161",
+                "duration": 7.08,
+                "label": "verse"
+            }
+        ],
+        "structure": "chorus-verse",
+        "stats": {
+            "count": 2,
+            "duration": 23.16,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "ТНМК _ _Люба_ Люба_.wav": {
+        "filename": "ТНМК _ _Люба_ Люба_.wav",
+        "processing_sec": 0.81,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 4.44,
+                "time": "00:00.000 → 00:04.440",
+                "duration": 4.44,
+                "label": "intro"
+            },
+            {
+                "start": 4.44,
+                "end": 23.76,
+                "time": "00:04.440 → 00:23.761",
+                "duration": 19.32,
+                "label": "chorus"
+            },
+            {
+                "start": 23.76,
+                "end": 39.24,
+                "time": "00:23.761 → 00:39.242",
+                "duration": 15.48,
+                "label": "verse"
+            },
+            {
+                "start": 39.24,
+                "end": 57.48,
+                "time": "00:39.242 → 00:57.482",
+                "duration": 18.24,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-chorus-verse-chorus",
+        "stats": {
+            "count": 4,
+            "duration": 57.48,
+            "labels": {
+                "chorus": 2,
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "진주-난 괜찮아.wav": {
+        "filename": "진주-난 괜찮아.wav",
+        "processing_sec": 0.53,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 15.36,
+                "time": "00:00.000 → 00:15.361",
+                "duration": 15.36,
+                "label": "chorus"
+            },
+            {
+                "start": 15.36,
+                "end": 28.68,
+                "time": "00:15.361 → 00:28.681",
+                "duration": 13.32,
+                "label": "verse"
+            },
+            {
+                "start": 28.68,
+                "end": 33.48,
+                "time": "00:28.681 → 00:33.481",
+                "duration": 4.8,
+                "label": "outro"
+            }
+        ],
+        "structure": "chorus-verse-outro",
+        "stats": {
+            "count": 3,
+            "duration": 33.48,
+            "labels": {
+                "chorus": 1,
+                "verse": 1,
+                "outro": 1
+            }
+        }
+    }
+}
