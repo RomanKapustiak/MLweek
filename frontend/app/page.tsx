@@ -495,7 +495,7 @@ export default function MusicScanner() {
         <footer className="py-6 px-6 lg:px-12 border-t border-slate-200">
           <div className="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             <div className="flex items-center gap-6 text-sm text-slate-500">
-              <span className="font-light">2024 BeatGuard AI</span>
+              <span className="font-light">2025 BeatGuard AI</span>
               <span className="hidden sm:inline text-slate-300">|</span>
               <a href="#" className="hover:text-sky-600 transition-colors">Політика конфіденційності</a>
               <a href="#" className="hover:text-sky-600 transition-colors">Умови використання</a>
