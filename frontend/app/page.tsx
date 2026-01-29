@@ -612,7 +612,7 @@ export default function MusicScanner() {
               <a href="#" className="hover:text-sky-600 transition-colors">Умови використання</a>
             </div>
             <div className="flex items-center gap-4">
-              <a href="#" className="text-slate-500 hover:text-sky-600 transition-colors">
+              <a href="https://github.com/tylpanix/MLweek" className="text-slate-500 hover:text-sky-600 transition-colors">
                 <GithubIcon />
               </a>
               <span className="text-xs text-slate-500 font-light tracking-wide">v1.0.0</span>
