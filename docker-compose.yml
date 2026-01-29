@@ -9,5 +9,30 @@ services:
       - "3000:3000"
     environment:
       - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend
     restart: unless-stopped
     container_name: music-frontend
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount datasets (read-only for safety)
+      - ./backend/datasets:/app/datasets:ro
+      # Mount cache for embeddings (read-write)
+      - backend-cache:/app/cache
+    environment:
+      - DATASETS_DIR=/app/datasets
+      - CACHE_DIR=/app/cache
+      - SEGMENTATION_API_URL=http://13.220.223.194:8000
+    restart: unless-stopped
+    container_name: music-backend
+
+volumes:
+  backend-cache:
+    driver: local

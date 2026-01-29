@@ -1,0 +1,19 @@
+# Ignore for Docker build
+__pycache__/
+*.py[cod]
+*.pyo
+.git/
+.gitignore
+.venv/
+venv/
+.idea/
+.vscode/
+*.md
+notebooks/
+datasets/
+cache/
+separated_cache/
+*.pkl
+.ipynb_checkpoints/
+tests/
+*.log
