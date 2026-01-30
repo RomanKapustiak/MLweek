@@ -5,25 +5,25 @@ import { useEffect, useState } from "react";
 
 const WarningIcon = () => (
   <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-    <path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" strokeLinecap="round" strokeLinejoin="round"/>
+    <path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
 const CloseIcon = () => (
   <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
-    <line x1="18" y1="6" x2="6" y2="18" strokeLinecap="round" strokeLinejoin="round"/>
-    <line x1="6" y1="6" x2="18" y2="18" strokeLinecap="round" strokeLinejoin="round"/>
+    <line x1="18" y1="6" x2="6" y2="18" strokeLinecap="round" strokeLinejoin="round" />
+    <line x1="6" y1="6" x2="18" y2="18" strokeLinecap="round" strokeLinejoin="round" />
   </svg>
 );
 
-export default function PlagiarismAlert({ 
-  isVisible, 
+export default function PlagiarismAlert({
+  isVisible,
   onClose,
   matchTitle,
   matchArtist,
   matchScore
-}: { 
-  isVisible: boolean; 
+}: {
+  isVisible: boolean;
   onClose: () => void;
   matchTitle: string;
   matchArtist: string;
@@ -60,7 +60,7 @@ export default function PlagiarismAlert({
             className="fixed inset-0 z-50 flex items-center justify-center pointer-events-none"
           >
             <div className="relative bg-white/90 backdrop-blur-xl rounded-3xl shadow-2xl shadow-rose-200/30 border border-rose-100 max-w-md w-full mx-4 overflow-hidden pointer-events-auto">
-              
+
               {/* Animated background pulse */}
               {showPulse && (
                 <motion.div
@@ -153,11 +153,8 @@ export default function PlagiarismAlert({
                 >
                   <button
                     onClick={onClose}
-                    className="px-6 py-3 rounded-full text-sm font-medium text-slate-600 bg-slate-100 hover:bg-slate-200 transition-colors"
+                    className="px-6 py-3 rounded-full text-sm font-medium text-white bg-gradient-to-r from-rose-500 to-orange-500 hover:from-rose-600 hover:to-orange-600 transition-all shadow-lg shadow-rose-200/50"
                   >
-                    Закрити
-                  </button>
-                  <button className="px-6 py-3 rounded-full text-sm font-medium text-white bg-gradient-to-r from-rose-500 to-orange-500 hover:from-rose-600 hover:to-orange-600 transition-all shadow-lg shadow-rose-200/50">
                     Детальний звіт
                   </button>
                 </motion.div>

@@ -1,0 +1,651 @@
+{
+    "Astrud Gilberto - Maria Quiet.wav": {
+        "filename": "Astrud Gilberto - Maria Quiet.wav",
+        "processing_sec": 0.41,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 22.32,
+                "time": "00:00.000 → 00:22.321",
+                "duration": 22.32,
+                "label": "intro"
+            },
+            {
+                "start": 22.32,
+                "end": 27.6,
+                "time": "00:22.321 → 00:27.601",
+                "duration": 5.28,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse",
+        "stats": {
+            "count": 2,
+            "duration": 27.6,
+            "labels": {
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Carmen - Habanera.wav": {
+        "filename": "Carmen - Habanera.wav",
+        "processing_sec": 0.55,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 3.96,
+                "time": "00:00.000 → 00:03.960",
+                "duration": 3.96,
+                "label": "intro"
+            },
+            {
+                "start": 3.96,
+                "end": 18.96,
+                "time": "00:03.960 → 00:18.961",
+                "duration": 15.0,
+                "label": "verse"
+            },
+            {
+                "start": 18.96,
+                "end": 35.04,
+                "time": "00:18.961 → 00:35.041",
+                "duration": 16.08,
+                "label": "verse"
+            },
+            {
+                "start": 35.04,
+                "end": 36.72,
+                "time": "00:35.041 → 00:36.721",
+                "duration": 1.68,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-verse-verse-chorus",
+        "stats": {
+            "count": 4,
+            "duration": 36.72,
+            "labels": {
+                "chorus": 1,
+                "verse": 2,
+                "intro": 1
+            }
+        }
+    },
+    "Computer Love _2009 Remaster_.wav": {
+        "filename": "Computer Love _2009 Remaster_.wav",
+        "processing_sec": 0.5,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 11.64,
+                "time": "00:00.000 → 00:11.640",
+                "duration": 11.64,
+                "label": "intro"
+            },
+            {
+                "start": 11.64,
+                "end": 31.08,
+                "time": "00:11.640 → 00:31.081",
+                "duration": 19.44,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 31.08,
+            "labels": {
+                "chorus": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Crazy Frog - Axel F _Official Video_.wav": {
+        "filename": "Crazy Frog - Axel F _Official Video_.wav",
+        "processing_sec": 0.61,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 6.96,
+                "time": "00:00.000 → 00:06.960",
+                "duration": 6.96,
+                "label": "intro"
+            },
+            {
+                "start": 6.96,
+                "end": 20.88,
+                "time": "00:06.960 → 00:20.881",
+                "duration": 13.92,
+                "label": "inst"
+            },
+            {
+                "start": 20.88,
+                "end": 34.56,
+                "time": "00:20.881 → 00:34.561",
+                "duration": 13.68,
+                "label": "chorus"
+            },
+            {
+                "start": 34.56,
+                "end": 41.64,
+                "time": "00:34.561 → 00:41.642",
+                "duration": 7.08,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-inst-chorus-verse",
+        "stats": {
+            "count": 4,
+            "duration": 41.64,
+            "labels": {
+                "chorus": 1,
+                "verse": 1,
+                "intro": 1,
+                "inst": 1
+            }
+        }
+    },
+    "Gloria Gaynor-I Will Survive.wav": {
+        "filename": "Gloria Gaynor-I Will Survive.wav",
+        "processing_sec": 0.59,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 8.76,
+                "time": "00:00.000 → 00:08.760",
+                "duration": 8.76,
+                "label": "chorus"
+            },
+            {
+                "start": 8.76,
+                "end": 24.96,
+                "time": "00:08.760 → 00:24.961",
+                "duration": 16.2,
+                "label": "inst"
+            },
+            {
+                "start": 24.96,
+                "end": 39.12,
+                "time": "00:24.961 → 00:39.122",
+                "duration": 14.16,
+                "label": "verse"
+            }
+        ],
+        "structure": "chorus-inst-verse",
+        "stats": {
+            "count": 3,
+            "duration": 39.12,
+            "labels": {
+                "chorus": 1,
+                "verse": 1,
+                "inst": 1
+            }
+        }
+    },
+    "Jennifer Rush - The Power Of Love _Official Video_ _VOD_.wav": {
+        "filename": "Jennifer Rush - The Power Of Love _Official Video_ _VOD_.wav",
+        "processing_sec": 0.52,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 28.08,
+                "time": "00:00.000 → 00:28.081",
+                "duration": 28.08,
+                "label": "verse"
+            },
+            {
+                "start": 28.08,
+                "end": 32.52,
+                "time": "00:28.081 → 00:32.521",
+                "duration": 4.44,
+                "label": "chorus"
+            }
+        ],
+        "structure": "verse-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 32.52,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "Joyful Noise - Official Music Video_ FLAME feat_ Lecrae _ John Reilly.wav": {
+        "filename": "Joyful Noise - Official Music Video_ FLAME feat_ Lecrae _ John Reilly.wav",
+        "processing_sec": 0.53,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 12.12,
+                "time": "00:00.000 → 00:12.120",
+                "duration": 12.12,
+                "label": "intro"
+            },
+            {
+                "start": 12.12,
+                "end": 34.2,
+                "time": "00:12.120 → 00:34.201",
+                "duration": 22.08,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse",
+        "stats": {
+            "count": 2,
+            "duration": 34.2,
+            "labels": {
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Las Chicas Del Can El Negro No Puede.wav": {
+        "filename": "Las Chicas Del Can El Negro No Puede.wav",
+        "processing_sec": 0.55,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 21.0,
+                "time": "00:00.000 → 00:21.001",
+                "duration": 21.0,
+                "label": "inst"
+            },
+            {
+                "start": 21.0,
+                "end": 35.76,
+                "time": "00:21.001 → 00:35.761",
+                "duration": 14.76,
+                "label": "verse"
+            }
+        ],
+        "structure": "inst-verse",
+        "stats": {
+            "count": 2,
+            "duration": 35.76,
+            "labels": {
+                "verse": 1,
+                "inst": 1
+            }
+        }
+    },
+    "Major Lazer - Sua Cara _Feat_ Anitta _ Pabllo Vittar_ _Official Music Video_.wav": {
+        "filename": "Major Lazer - Sua Cara _Feat_ Anitta _ Pabllo Vittar_ _Official Music Video_.wav",
+        "processing_sec": 0.56,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 18.36,
+                "time": "00:00.000 → 00:18.361",
+                "duration": 18.36,
+                "label": "chorus"
+            },
+            {
+                "start": 18.36,
+                "end": 37.2,
+                "time": "00:18.361 → 00:37.201",
+                "duration": 18.84,
+                "label": "chorus"
+            }
+        ],
+        "structure": "chorus-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 37.2,
+            "labels": {
+                "chorus": 2
+            }
+        }
+    },
+    "Queen - Under Pressure _Official Video_.wav": {
+        "filename": "Queen - Under Pressure _Official Video_.wav",
+        "processing_sec": 0.37,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 21.72,
+                "time": "00:00.000 → 00:21.721",
+                "duration": 21.72,
+                "label": "chorus"
+            },
+            {
+                "start": 21.72,
+                "end": 24.96,
+                "time": "00:21.721 → 00:24.961",
+                "duration": 3.24,
+                "label": "inst"
+            }
+        ],
+        "structure": "chorus-inst",
+        "stats": {
+            "count": 2,
+            "duration": 24.96,
+            "labels": {
+                "chorus": 1,
+                "inst": 1
+            }
+        }
+    },
+    "Right Said Fred - I_m Too Sexy _Original Mix - 2006 Version_.wav": {
+        "filename": "Right Said Fred - I_m Too Sexy _Original Mix - 2006 Version_.wav",
+        "processing_sec": 0.59,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 1.92,
+                "time": "00:00.000 → 00:01.920",
+                "duration": 1.92,
+                "label": "silence"
+            },
+            {
+                "start": 1.92,
+                "end": 25.44,
+                "time": "00:01.920 → 00:25.441",
+                "duration": 23.52,
+                "label": "inst"
+            },
+            {
+                "start": 25.44,
+                "end": 40.56,
+                "time": "00:25.441 → 00:40.562",
+                "duration": 15.12,
+                "label": "verse"
+            }
+        ],
+        "structure": "silence-inst-verse",
+        "stats": {
+            "count": 3,
+            "duration": 40.56,
+            "labels": {
+                "verse": 1,
+                "silence": 1,
+                "inst": 1
+            }
+        }
+    },
+    "Sam Smith - I_m Not The Only One.wav": {
+        "filename": "Sam Smith - I_m Not The Only One.wav",
+        "processing_sec": 0.99,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 1.08,
+                "time": "00:00.000 → 00:01.080",
+                "duration": 1.08,
+                "label": "intro"
+            },
+            {
+                "start": 1.08,
+                "end": 24.36,
+                "time": "00:01.080 → 00:24.361",
+                "duration": 23.28,
+                "label": "verse"
+            },
+            {
+                "start": 24.36,
+                "end": 46.92,
+                "time": "00:24.361 → 00:46.922",
+                "duration": 22.56,
+                "label": "verse"
+            },
+            {
+                "start": 46.92,
+                "end": 70.32,
+                "time": "00:46.922 → 01:10.323",
+                "duration": 23.4,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-verse-verse-chorus",
+        "stats": {
+            "count": 4,
+            "duration": 70.32,
+            "labels": {
+                "chorus": 1,
+                "verse": 2,
+                "intro": 1
+            }
+        }
+    },
+    "September - Cry For You.wav": {
+        "filename": "September - Cry For You.wav",
+        "processing_sec": 0.57,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 15.24,
+                "time": "00:00.000 → 00:15.241",
+                "duration": 15.24,
+                "label": "intro"
+            },
+            {
+                "start": 15.24,
+                "end": 30.0,
+                "time": "00:15.241 → 00:30.001",
+                "duration": 14.76,
+                "label": "chorus"
+            },
+            {
+                "start": 30.0,
+                "end": 38.28,
+                "time": "00:30.001 → 00:38.282",
+                "duration": 8.28,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-chorus-verse",
+        "stats": {
+            "count": 3,
+            "duration": 38.28,
+            "labels": {
+                "chorus": 1,
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "Sting - Shape of My Heart _Official Music Video_.wav": {
+        "filename": "Sting - Shape of My Heart _Official Music Video_.wav",
+        "processing_sec": 0.66,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 23.04,
+                "time": "00:00.000 → 00:23.041",
+                "duration": 23.04,
+                "label": "intro"
+            },
+            {
+                "start": 23.04,
+                "end": 45.6,
+                "time": "00:23.041 → 00:45.602",
+                "duration": 22.56,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse",
+        "stats": {
+            "count": 2,
+            "duration": 45.6,
+            "labels": {
+                "verse": 1,
+                "intro": 1
+            }
+        }
+    },
+    "The Gap Band - Oops Upside Your Head.wav": {
+        "filename": "The Gap Band - Oops Upside Your Head.wav",
+        "processing_sec": 0.28,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 9.0,
+                "time": "00:00.000 → 00:09.000",
+                "duration": 9.0,
+                "label": "verse"
+            },
+            {
+                "start": 9.0,
+                "end": 17.52,
+                "time": "00:09.000 → 00:17.521",
+                "duration": 8.52,
+                "label": "chorus"
+            }
+        ],
+        "structure": "verse-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 17.52,
+            "labels": {
+                "chorus": 1,
+                "verse": 1
+            }
+        }
+    },
+    "The Monkees _ Mary_ Mary.wav": {
+        "filename": "The Monkees _ Mary_ Mary.wav",
+        "processing_sec": 0.52,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 9.6,
+                "time": "00:00.000 → 00:09.600",
+                "duration": 9.6,
+                "label": "intro"
+            },
+            {
+                "start": 9.6,
+                "end": 22.8,
+                "time": "00:09.600 → 00:22.801",
+                "duration": 13.2,
+                "label": "verse"
+            },
+            {
+                "start": 22.8,
+                "end": 34.2,
+                "time": "00:22.801 → 00:34.201",
+                "duration": 11.4,
+                "label": "verse"
+            }
+        ],
+        "structure": "intro-verse-verse",
+        "stats": {
+            "count": 3,
+            "duration": 34.2,
+            "labels": {
+                "verse": 2,
+                "intro": 1
+            }
+        }
+    },
+    "The Police - Message In A Bottle _Official Music Video_.wav": {
+        "filename": "The Police - Message In A Bottle _Official Music Video_.wav",
+        "processing_sec": 0.56,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 6.6,
+                "time": "00:00.000 → 00:06.600",
+                "duration": 6.6,
+                "label": "intro"
+            },
+            {
+                "start": 6.6,
+                "end": 19.44,
+                "time": "00:06.600 → 00:19.441",
+                "duration": 12.84,
+                "label": "verse"
+            },
+            {
+                "start": 19.44,
+                "end": 31.92,
+                "time": "00:19.441 → 00:31.921",
+                "duration": 12.48,
+                "label": "verse"
+            },
+            {
+                "start": 31.92,
+                "end": 37.68,
+                "time": "00:31.921 → 00:37.682",
+                "duration": 5.76,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-verse-verse-chorus",
+        "stats": {
+            "count": 4,
+            "duration": 37.68,
+            "labels": {
+                "chorus": 1,
+                "verse": 2,
+                "intro": 1
+            }
+        }
+    },
+    "Without you - Badfinger.wav": {
+        "filename": "Without you - Badfinger.wav",
+        "processing_sec": 0.41,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 14.16,
+                "time": "00:00.000 → 00:14.161",
+                "duration": 14.16,
+                "label": "chorus"
+            },
+            {
+                "start": 14.16,
+                "end": 27.72,
+                "time": "00:14.161 → 00:27.721",
+                "duration": 13.56,
+                "label": "chorus"
+            }
+        ],
+        "structure": "chorus-chorus",
+        "stats": {
+            "count": 2,
+            "duration": 27.72,
+            "labels": {
+                "chorus": 2
+            }
+        }
+    },
+    "_Official Audio_ 이정현_Lee Jung-hyun_ - 와.wav": {
+        "filename": "_Official Audio_ 이정현_Lee Jung-hyun_ - 와.wav",
+        "processing_sec": 0.64,
+        "segments": [
+            {
+                "start": 0.0,
+                "end": 15.0,
+                "time": "00:00.000 → 00:15.001",
+                "duration": 15.0,
+                "label": "intro"
+            },
+            {
+                "start": 15.0,
+                "end": 30.24,
+                "time": "00:15.001 → 00:30.241",
+                "duration": 15.24,
+                "label": "inst"
+            },
+            {
+                "start": 30.24,
+                "end": 44.04,
+                "time": "00:30.241 → 00:44.042",
+                "duration": 13.8,
+                "label": "chorus"
+            }
+        ],
+        "structure": "intro-inst-chorus",
+        "stats": {
+            "count": 3,
+            "duration": 44.04,
+            "labels": {
+                "chorus": 1,
+                "intro": 1,
+                "inst": 1
+            }
+        }
+    }
+}
