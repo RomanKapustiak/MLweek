@@ -24,6 +24,7 @@ interface Match {
   mert_score: number;
   dtw_score: number;
   color: string;
+  music_length: number;
 }
 
 interface SegmentStats {
@@ -166,10 +167,10 @@ function AnalysisProgress({ stage, progress }: { stage: number; progress: number
               }`}
           >
             <div className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-700 ${i < stage
-                ? 'bg-white/90 text-violet-600 shadow-lg'
-                : i === stage
-                  ? 'bg-white text-violet-600 shadow-xl ring-2 ring-white/50 backdrop-blur-sm'
-                  : 'bg-white/20 text-white backdrop-blur-sm border border-white/30'
+              ? 'bg-white/90 text-violet-600 shadow-lg'
+              : i === stage
+                ? 'bg-white text-violet-600 shadow-xl ring-2 ring-white/50 backdrop-blur-sm'
+                : 'bg-white/20 text-white backdrop-blur-sm border border-white/30'
               }`}>
               {i < stage ? <CheckIcon /> : s.icon}
             </div>
@@ -184,21 +185,13 @@ function AnalysisProgress({ stage, progress }: { stage: number; progress: number
   );
 }
 
-// Song schema - більша висота та текст
+// Song schema - labels on segments
 function SongSchema({ segments }: { segments: { color: string; start: number; end: number; label: string }[] }) {
   return (
     <div className="w-full">
       <div className="flex items-center gap-3 mb-4">
         <span className="text-sm font-medium text-slate-500 tracking-[0.2em] uppercase">Схема пісні</span>
         <div className="flex-1 h-px bg-gradient-to-r from-slate-200/50 to-transparent" />
-        <div className="flex gap-5">
-          {segments.map((seg, i) => (
-            <div key={i} className="flex items-center gap-2 text-sm">
-              <div className={`w-2.5 h-2.5 rounded-full ${seg.color}`} />
-              <span className="text-slate-500 font-light tracking-wide">{seg.label}</span>
-            </div>
-          ))}
-        </div>
       </div>
 
       <div className="relative h-24 bg-white/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/30">
@@ -214,12 +207,16 @@ function SongSchema({ segments }: { segments: { color: string; start: number; en
         {segments.map((seg, i) => (
           <div
             key={i}
-            className={`absolute top-2 bottom-2 ${seg.color} rounded-xl opacity-50`}
+            className={`absolute top-2 bottom-2 ${seg.color} rounded-xl opacity-50 flex items-center justify-center group`}
             style={{
               left: `${seg.start * 100}%`,
               width: `${(seg.end - seg.start) * 100}%`,
             }}
-          />
+          >
+            <span className="text-xs font-semibold text-white drop-shadow-lg tracking-wider uppercase opacity-90 group-hover:opacity-100 transition-opacity">
+              {seg.label}
+            </span>
+          </div>
         ))}
 
         <div className="absolute bottom-2 left-0 right-0 flex justify-between px-4 text-xs text-slate-500 font-mono tracking-wider">
@@ -285,8 +282,8 @@ function MatchRow({
 
         {/* Score */}
         <div className={`px-5 py-2 rounded-full text-base font-semibold min-w-[80px] text-center transition-all duration-300 ${score >= 80 ? 'bg-rose-100/60 text-rose-600 group-hover:bg-rose-100' :
-            score >= 50 ? 'bg-amber-100/60 text-amber-600 group-hover:bg-amber-100' :
-              'bg-emerald-100/60 text-emerald-600 group-hover:bg-emerald-100'
+          score >= 50 ? 'bg-amber-100/60 text-amber-600 group-hover:bg-amber-100' :
+            'bg-emerald-100/60 text-emerald-600 group-hover:bg-emerald-100'
           }`}>
           {score}%
         </div>
@@ -541,8 +538,8 @@ export default function MusicScanner() {
                     onClick={startAnalysis}
                     disabled={!selectedFile}
                     className={`mt-6 px-10 py-3.5 rounded-full font-medium tracking-wide transition-all duration-500 flex items-center justify-center gap-2 shadow-xl border-2 mx-auto text-base ${selectedFile
-                        ? 'bg-gradient-to-r from-sky-400 to-violet-500 text-white border-transparent hover:shadow-sky-200/50 hover:scale-105'
-                        : 'bg-white/95 text-slate-400 border-slate-200 cursor-not-allowed'
+                      ? 'bg-gradient-to-r from-sky-400 to-violet-500 text-white border-transparent hover:shadow-sky-200/50 hover:scale-105'
+                      : 'bg-white/95 text-slate-400 border-slate-200 cursor-not-allowed'
                       }`}
                   >
                     <WaveIcon />
@@ -556,6 +553,13 @@ export default function MusicScanner() {
           {/* Results Section - Full Width */}
           {showResults && (
             <div className="w-full max-w-5xl mt-2 space-y-6 pb-12 animate-in fade-in slide-in-from-bottom-4 duration-700">
+
+              {/* Music Name */}
+              <div className="w-full mb-6">
+                <h3 className="text-2xl font-semibold text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-violet-600">
+                  {analysisResult?.filename}
+                </h3>
+              </div>
 
               {/* Original Song Schema */}
               <div className="w-full">
@@ -575,7 +579,6 @@ export default function MusicScanner() {
               {/* Stats Row */}
               <div className="flex items-center justify-center gap-16 py-6">
                 {[
-                  { label: 'Знайдено збігів', value: String(analysisResult?.matches.length || 0), color: 'text-sky-600' },
                   { label: 'Максимальний збіг', value: `${Math.round(analysisResult?.max_score || 0)}%`, color: 'text-rose-600' },
                   { label: 'Час аналізу', value: `${Math.round(analysisResult?.processing_sec || 0)} сек`, color: 'text-emerald-600' },
                 ].map((stat, i) => (

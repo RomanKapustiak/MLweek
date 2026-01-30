@@ -19,6 +19,7 @@ class Match(BaseModel):
     mert_score: float
     dtw_score: float
     color: str
+    music_length: float  # Total duration of the matched song in seconds
 
 class SegmentStats(BaseModel):
     """Statistics about song segments."""

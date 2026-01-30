@@ -129,7 +129,8 @@ async def analyze_audio(file: UploadFile = File(...)):
                 time=m['time'],
                 mert_score=m['mert_score'],
                 dtw_score=m['dtw_score'],
-                color=m['color']
+                color=m['color'],
+                music_length=m['music_length']
             )
             for m in matches
         ]

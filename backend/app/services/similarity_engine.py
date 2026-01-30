@@ -71,10 +71,12 @@ class SimilarityEngine:
             if y is not None:
                 mert_wins = processor.process_windows(y, sr)
                 full_chroma = processor.compute_full_chroma(y, sr)
+                duration = len(y) / sr  # Calculate duration in seconds
                 
                 self.database[os.path.basename(f)] = {
                     'mert_windows': mert_wins,
-                    'full_chroma': full_chroma
+                    'full_chroma': full_chroma,
+                    'duration': duration
                 }
         
         # Save cache
@@ -179,6 +181,9 @@ class SimilarityEngine:
                 artist = "Unknown"
                 title = orig_name.replace('.wav', '')
             
+            # Get music length from database
+            music_length = self.database[orig_name].get('duration', 0.0)
+            
             results.append({
                 'title': title,
                 'artist': artist,
@@ -186,7 +191,8 @@ class SimilarityEngine:
                 'time': f"{int(best_q_start // 60):02d}:{int(best_q_start % 60):02d} - {int(best_q_end // 60):02d}:{int(best_q_end % 60):02d}",
                 'mert_score': round(mert_score, 2),
                 'dtw_score': round(best_dtw_sim, 2),
-                'color': colors[idx % len(colors)]
+                'color': colors[idx % len(colors)],
+                'music_length': round(music_length, 2)
             })
         
         # Sort by score
