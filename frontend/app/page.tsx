@@ -295,11 +295,23 @@ export default function MusicScanner() {
   const audioRef = useRef<HTMLAudioElement>(null);
   const [currentlyPlaying, setCurrentlyPlaying] = useState<string | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
+  const [uploadedFileUrl, setUploadedFileUrl] = useState<string | null>(null);
 
   const handleFileSelect = useCallback((file: File) => {
     setSelectedFile(file);
     setError(null);
   }, []);
+
+  // Create object URL when file is selected
+  useEffect(() => {
+    if (selectedFile) {
+      const url = URL.createObjectURL(selectedFile);
+      setUploadedFileUrl(url);
+      return () => URL.revokeObjectURL(url); // Cleanup
+    } else {
+      setUploadedFileUrl(null);
+    }
+  }, [selectedFile]);
 
   const handleDrop = useCallback((e: React.DragEvent) => {
     e.preventDefault();
@@ -558,8 +570,38 @@ export default function MusicScanner() {
                     </div>
                     {selectedFile ? (
                       <>
-                        <p className="text-sky-600 font-medium tracking-wide text-lg">{selectedFile.name}</p>
-                        <span className="text-sm text-slate-500 mt-2 font-light">Клікніть для вибору іншого файлу</span>
+                        <div className="flex items-center gap-3 justify-center">
+                          {uploadedFileUrl && (
+                            <button
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                handlePlayAudio(uploadedFileUrl, 'uploaded');
+                              }}
+                              className={`w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 shadow-lg border flex-shrink-0 ${currentlyPlaying === 'uploaded' && isPlaying
+                                ? 'bg-gradient-to-br from-sky-400 to-violet-500 border-transparent shadow-sky-200/50'
+                                : 'bg-white/40 hover:bg-gradient-to-br hover:from-sky-400 hover:to-violet-500 hover:shadow-sky-200/20 border-white/50 hover:border-transparent backdrop-blur-sm'
+                                }`}
+                            >
+                              <span className={`transition-colors ${currentlyPlaying === 'uploaded' && isPlaying ? 'text-white' : 'text-slate-500 hover:text-white'
+                                }`}>
+                                {currentlyPlaying === 'uploaded' && isPlaying ? (
+                                  <svg className="w-3 h-3" viewBox="0 0 24 24" fill="currentColor">
+                                    <rect x="6" y="4" width="4" height="16" />
+                                    <rect x="14" y="4" width="4" height="16" />
+                                  </svg>
+                                ) : (
+                                  <svg className="w-3 h-3 ml-0.5" viewBox="0 0 24 24" fill="currentColor">
+                                    <polygon points="5,3 19,12 5,21" />
+                                  </svg>
+                                )}
+                              </span>
+                            </button>
+                          )}
+                          <div className="text-left">
+                            <p className="text-sky-600 font-medium tracking-wide text-lg">{selectedFile.name}</p>
+                            <span className="text-sm text-slate-500 mt-1 font-light">Клікніть для вибору іншого файлу</span>
+                          </div>
+                        </div>
                       </>
                     ) : (
                       <>
@@ -606,10 +648,27 @@ export default function MusicScanner() {
                   <span className="text-sm font-medium text-slate-500 tracking-[0.2em] uppercase">Оригінальний трек</span>
                   <div className="flex-1 h-px bg-gradient-to-r from-slate-200/50 to-transparent" />
                   <div className="flex items-center gap-3">
-                    <button className="w-11 h-11 rounded-full bg-gradient-to-br from-sky-400 to-violet-500 flex items-center justify-center shadow-md shadow-sky-200/30 hover:scale-105 transition-transform">
-                      <span className="text-white ml-0.5"><PlayIcon /></span>
-                    </button>
-                    <span className="text-sm text-slate-500 font-mono">3:24</span>
+                    {uploadedFileUrl && (
+                      <button
+                        onClick={() => handlePlayAudio(uploadedFileUrl, 'uploaded')}
+                        className={`w-11 h-11 rounded-full flex items-center justify-center shadow-md transition-all duration-300 ${currentlyPlaying === 'uploaded' && isPlaying
+                            ? 'bg-gradient-to-br from-sky-400 to-violet-500 shadow-sky-200/50 scale-105'
+                            : 'bg-gradient-to-br from-sky-400 to-violet-500 shadow-sky-200/30 hover:scale-105'
+                          }`}
+                      >
+                        <span className="text-white ml-0.5">
+                          {currentlyPlaying === 'uploaded' && isPlaying ? (
+                            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                              <rect x="6" y="4" width="4" height="16" />
+                              <rect x="14" y="4" width="4" height="16" />
+                            </svg>
+                          ) : (
+                            <PlayIcon />
+                          )}
+                        </span>
+                      </button>
+                    )}
+                    <span className="text-sm text-slate-500 font-mono">{analysisResult?.stats?.duration ? `${Math.floor(analysisResult.stats.duration / 60)}:${String(Math.floor(analysisResult.stats.duration % 60)).padStart(2, '0')}` : '0:00'}</span>
                   </div>
                 </div>
                 <SongSchema segments={songSegments} />
@@ -655,7 +714,7 @@ export default function MusicScanner() {
         <footer className="py-6 px-6 lg:px-12 border-t border-slate-200">
           <div className="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
             <div className="flex items-center gap-6 text-sm text-slate-500">
-              <span className="font-light">2025 BeatGuard AI</span>
+              <span className="font-light">2026 BeatGuard AI</span>
               <span className="hidden sm:inline text-slate-300">|</span>
               <a href="#" className="hover:text-sky-600 transition-colors">Політика конфіденційності</a>
               <a href="#" className="hover:text-sky-600 transition-colors">Умови використання</a>
@@ -668,19 +727,20 @@ export default function MusicScanner() {
             </div>
           </div>
         </footer>
-      </div>
+      </div >
 
       {/* Plagiarism Alert Modal */}
-      <PlagiarismAlert
+      < PlagiarismAlert
         isVisible={showAlert}
-        onClose={() => setShowAlert(false)}
+        onClose={() => setShowAlert(false)
+        }
         matchTitle={analysisResult?.matches[0]?.title || "Unknown"}
         matchArtist={analysisResult?.matches[0]?.artist || "Unknown"}
         matchScore={Math.round(analysisResult?.max_score || 0)}
       />
 
       {/* Hidden audio element for playback */}
-      <audio ref={audioRef} />
-    </main>
+      < audio ref={audioRef} />
+    </main >
   );
 }
