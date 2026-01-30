@@ -234,14 +234,9 @@ function MatchRow({
         </button>
 
         {/* Info */}
-        <div className="w-56 flex-shrink-0">
+        <div className="flex-1">
           <h3 className="font-semibold text-slate-700 group-hover:text-transparent group-hover:bg-clip-text group-hover:bg-gradient-to-r group-hover:from-sky-500 group-hover:to-violet-500 transition-all duration-300 text-lg">{title}</h3>
           <p className="text-sm text-slate-500 mt-1 font-light">{artist}</p>
-        </div>
-
-        {/* Waveform */}
-        <div className="flex-1 h-12 rounded-lg overflow-hidden min-w-0">
-          <Waveform segments={segments} isActive={isHovered} />
         </div>
 
         {/* Time */}
