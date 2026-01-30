@@ -246,7 +246,7 @@ function MatchRow({
         </div>
 
         {/* Score */}
-        <div className={`px-5 py-2 rounded-full text-base font-semibold min-w-[80px] text-center transition-all duration-300 ${score >= 80 ? 'bg-rose-100/60 text-rose-600 group-hover:bg-rose-100' :
+        <div className={`px-5 py-2 rounded-full text-base font-semibold w-[95px] text-center transition-all duration-300 ${score >= 80 ? 'bg-rose-100/60 text-rose-600 group-hover:bg-rose-100' :
           score >= 50 ? 'bg-amber-100/60 text-amber-600 group-hover:bg-amber-100' :
             'bg-emerald-100/60 text-emerald-600 group-hover:bg-emerald-100'
           }`}>
