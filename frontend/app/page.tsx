@@ -142,44 +142,14 @@ function Waveform({ segments, isActive = false }: { segments: { color: string; s
 
 // Progress stages — білий текст під час аналізу (куля фіолетова)
 function AnalysisProgress({ stage, progress }: { stage: number; progress: number }) {
-  const stages = [
-    { name: 'Завантаження', icon: <UploadIcon /> },
-    { name: 'Аналіз вокалу', icon: <VocalIcon /> },
-    { name: 'Перевірка ритму', icon: <WaveIcon /> },
-    { name: 'Тональність', icon: <MusicIcon /> },
-    { name: 'Пошук збігів', icon: <FrequencyIcon /> },
-  ];
+
 
   return (
     <div className="text-center relative z-10">
       <div className="mb-6">
-        <p className="text-xl font-extralight tracking-[0.25em] text-white uppercase drop-shadow-lg">{stages[stage]?.name}</p>
-        <p className="text-8xl font-thin text-white mt-4 tabular-nums drop-shadow-lg">
-          {Math.round(progress)}%
+        <p className="text-4xl font-light tracking-[0.3em] text-white uppercase drop-shadow-lg animate-pulse">
+          Завантаження...
         </p>
-      </div>
-
-      <div className="flex justify-center gap-3 mt-10">
-        {stages.map((s, i) => (
-          <div
-            key={i}
-            className={`relative transition-all duration-700 ${i <= stage ? 'opacity-100' : 'opacity-30'
-              }`}
-          >
-            <div className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-700 ${i < stage
-              ? 'bg-white/90 text-violet-600 shadow-lg'
-              : i === stage
-                ? 'bg-white text-violet-600 shadow-xl ring-2 ring-white/50 backdrop-blur-sm'
-                : 'bg-white/20 text-white backdrop-blur-sm border border-white/30'
-              }`}>
-              {i < stage ? <CheckIcon /> : s.icon}
-            </div>
-            {i < stages.length - 1 && (
-              <div className={`absolute top-1/2 left-full w-3 h-[1px] -translate-y-1/2 transition-all duration-700 ${i < stage ? 'bg-white/80' : 'bg-white/20'
-                }`} />
-            )}
-          </div>
-        ))}
       </div>
     </div>
   );
