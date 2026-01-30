@@ -208,7 +208,10 @@ function MatchRow({
   time,
   color,
   segments,
-  index
+  index,
+  onPlay,
+  isPlaying,
+  audioSrc
 }: {
   title: string;
   artist: string;
@@ -217,6 +220,9 @@ function MatchRow({
   color: string;
   segments: { color: string; start: number; end: number }[];
   index: number;
+  onPlay: () => void;
+  isPlaying: boolean;
+  audioSrc: string;
 }) {
   const [isHovered, setIsHovered] = useState(false);
 
@@ -229,8 +235,24 @@ function MatchRow({
     >
       <div className="flex items-center gap-6">
         {/* Play button */}
-        <button className="w-12 h-12 rounded-full bg-white/40 hover:bg-gradient-to-br hover:from-sky-400 hover:to-violet-500 flex items-center justify-center transition-all duration-300 group-hover:shadow-lg group-hover:shadow-sky-200/20 border border-white/50 group-hover:border-transparent backdrop-blur-sm flex-shrink-0">
-          <span className="text-slate-500 group-hover:text-white transition-colors ml-0.5"><PlayIcon /></span>
+        <button
+          onClick={onPlay}
+          className={`w-12 h-12 rounded-full flex items-center justify-center transition-all duration-300 shadow-lg border flex-shrink-0 ${isPlaying
+            ? 'bg-gradient-to-br from-sky-400 to-violet-500 border-transparent shadow-sky-200/50'
+            : 'bg-white/40 hover:bg-gradient-to-br hover:from-sky-400 hover:to-violet-500 group-hover:shadow-sky-200/20 border-white/50 group-hover:border-transparent backdrop-blur-sm'
+            }`}
+        >
+          <span className={`transition-colors ml-0.5 ${isPlaying ? 'text-white' : 'text-slate-500 group-hover:text-white'
+            }`}>
+            {isPlaying ? (
+              <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+                <rect x="6" y="4" width="4" height="16" />
+                <rect x="14" y="4" width="4" height="16" />
+              </svg>
+            ) : (
+              <PlayIcon />
+            )}
+          </span>
         </button>
 
         {/* Info */}
@@ -269,6 +291,11 @@ export default function MusicScanner() {
   const [error, setError] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
+  // Audio player state
+  const audioRef = useRef<HTMLAudioElement>(null);
+  const [currentlyPlaying, setCurrentlyPlaying] = useState<string | null>(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+
   const handleFileSelect = useCallback((file: File) => {
     setSelectedFile(file);
     setError(null);
@@ -283,6 +310,53 @@ export default function MusicScanner() {
   const handleDragOver = useCallback((e: React.DragEvent) => {
     e.preventDefault();
   }, []);
+
+  // Audio playback handlers
+  const handlePlayAudio = useCallback((audioSrc: string, trackId: string) => {
+    if (!audioRef.current) return;
+
+    // If clicking same track that's playing, pause it
+    if (currentlyPlaying === trackId && isPlaying) {
+      audioRef.current.pause();
+      setIsPlaying(false);
+      return;
+    }
+
+    // If different track, stop current and play new one
+    if (currentlyPlaying !== trackId) {
+      audioRef.current.pause();
+      audioRef.current.src = audioSrc;
+      audioRef.current.currentTime = 0;
+    }
+
+    audioRef.current.play();
+    setCurrentlyPlaying(trackId);
+    setIsPlaying(true);
+  }, [currentlyPlaying, isPlaying]);
+
+  // Handle audio end
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    const handleEnded = () => {
+      setIsPlaying(false);
+      setCurrentlyPlaying(null);
+    };
+
+    audio.addEventListener('ended', handleEnded);
+    return () => audio.removeEventListener('ended', handleEnded);
+  }, []);
+
+  // Helper function to generate audio file path from artist and title
+  const getAudioFilePath = useCallback((artist: string, title: string) => {
+    // Format: Artist - Title.wav (matching actual file names)
+    // Try WAV first, fallback to MP3
+    const wavPath = `/music/${artist} - ${title}.wav`;
+    return wavPath;
+  }, []);
+
+
 
   const startAnalysis = async () => {
     if (!selectedFile) {
@@ -563,7 +637,14 @@ export default function MusicScanner() {
               {/* Results List - Full Width Rows */}
               <div className="w-full space-y-2">
                 {results.map((result, i) => (
-                  <MatchRow key={i} {...result} index={i} />
+                  <MatchRow
+                    key={i}
+                    {...result}
+                    index={i}
+                    audioSrc={getAudioFilePath(result.artist, result.title)}
+                    onPlay={() => handlePlayAudio(getAudioFilePath(result.artist, result.title), result.title)}
+                    isPlaying={currentlyPlaying === result.title && isPlaying}
+                  />
                 ))}
               </div>
             </div>
@@ -597,6 +678,9 @@ export default function MusicScanner() {
         matchArtist={analysisResult?.matches[0]?.artist || "Unknown"}
         matchScore={Math.round(analysisResult?.max_score || 0)}
       />
+
+      {/* Hidden audio element for playback */}
+      <audio ref={audioRef} />
     </main>
   );
 }
